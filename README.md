@@ -170,6 +170,7 @@ npm run build
 ## Linki
 
 - **Repozytorium GitHub:** https://github.com/SleepyThree/atlas-panstw
+- **Opublikowana aplikacja:** https://projekt-atlas-panstw.vercel.app
 
 ## Możliwości rozwoju
 
