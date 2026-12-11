@@ -175,3 +175,6 @@ npm run build
 ## Możliwości rozwoju
 
 W przyszłości można dodać mapę świata, więcej informacji o państwach oraz prawdziwy system zapisywania zgłoszeń.
+
+## Autor
+Aleksander Ślimok klasa 5PT
